@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Événementiel — Apogée & Co</title>
-<meta name="description" content="Apogée & Co — Événementiel Prestige.">
+<title>Offres d'emploi — Apogée & Co</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
 :root{--navy:#0e1629;--navy2:#1a2744;--gold:#C9A84C;--gold-l:#e8d5a3;--gray:#8a9ab8;--text:#d4c9b0;--cream:#f5f0e8;}
@@ -174,175 +173,29 @@ footer{background:#080e1a;padding:36px 5vw;border-top:1px solid rgba(201,168,76,
 /* RESPONSIVE */
 @media(max-width:900px){.nav-links,.nav-cta{display:none;}.hamburger{display:flex;}.about-inner{grid-template-columns:1fr;gap:40px;}.values-grid{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}footer{flex-direction:column;text-align:center;}.modal-info-grid{grid-template-columns:1fr;}}
 </style>
-
 <style>
-/* ── PAGE SERVICE — MODÈLE TIMELINE PRESTIGE ── */
-.svc-hero {
-  height: 60vh;
-  display: flex; flex-direction: column;
-  align-items: center; justify-content: center;
-  padding: 120px 5vw 60px;
-  position: relative; overflow: hidden;
-  text-align: center;
-}
-.svc-hero-bg {
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse 90% 70% at 50% 60%, rgba(201,168,76,0.08) 0%, transparent 65%);
-}
-.svc-hero-grid {
-  position: absolute; inset: 0; pointer-events: none;
-  background-image:
-    linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
-  background-size: 50px 50px;
-}
-.svc-hero-eyebrow {
-  font-size: 9px; letter-spacing: 0.55em; color: var(--gold);
-  margin-bottom: 18px; position: relative; z-index: 2;
-}
-.svc-hero-title {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(36px, 6vw, 68px); font-weight: 300;
-  color: var(--gold-l); letter-spacing: 0.04em; line-height: 1.05;
-  position: relative; z-index: 2; margin-bottom: 20px;
-}
-.svc-hero-title em { font-style: italic; color: var(--gold); }
-.svc-hero-desc {
-  font-size: 14px; font-weight: 300; color: var(--gray);
-  max-width: 540px; line-height: 1.9; position: relative; z-index: 2;
-  margin-bottom: 32px;
-}
-.svc-hero-cta {
-  font-size: 10px; letter-spacing: 0.28em; color: var(--navy);
-  background: var(--gold); padding: 14px 34px;
-  text-decoration: none; transition: background 0.3s;
-  position: relative; z-index: 2;
-}
-.svc-hero-cta:hover { background: var(--gold-l); }
-
-/* ── TIMELINE PRESTATIONS ── */
-.svc-timeline-section {
-  padding: 100px 5vw;
-  background: #0b1120;
-}
-.svc-timeline-inner {
-  max-width: 900px; margin: 0 auto;
-}
-.svc-tl-header {
-  text-align: center; margin-bottom: 80px;
-}
-.svc-tl-header .pre {
-  font-size: 9px; letter-spacing: 0.5em; color: var(--gold);
-  display: block; margin-bottom: 14px;
-}
-.svc-tl-header h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(26px, 4vw, 40px); font-weight: 300;
-  color: var(--gold-l); letter-spacing: 0.06em;
-}
-
-.svc-tl-items { display: flex; flex-direction: column; gap: 0; }
-
-.svc-tl-item {
-  display: grid;
-  grid-template-columns: 1fr 52px 1fr;
-  gap: 0;
-  min-height: 120px;
-}
-
-/* Alternance gauche/droite */
-.svc-tl-item:nth-child(odd) .svc-tl-left  { order: 1; text-align: right; padding-right: 40px; }
-.svc-tl-item:nth-child(odd) .svc-tl-center{ order: 2; }
-.svc-tl-item:nth-child(odd) .svc-tl-right { order: 3; padding-left: 40px; opacity: 0; pointer-events: none; }
-
-.svc-tl-item:nth-child(even) .svc-tl-left  { order: 1; opacity: 0; pointer-events: none; }
-.svc-tl-item:nth-child(even) .svc-tl-center{ order: 2; }
-.svc-tl-item:nth-child(even) .svc-tl-right { order: 3; padding-left: 40px; }
-
-.svc-tl-left, .svc-tl-right {
-  padding-top: 8px; padding-bottom: 40px;
-  display: flex; flex-direction: column; justify-content: flex-start;
-}
-.svc-tl-center {
-  display: flex; flex-direction: column; align-items: center;
-  padding-bottom: 0;
-}
-.svc-tl-dot-wrap {
-  display: flex; flex-direction: column; align-items: center; height: 100%;
-}
-.svc-tl-icon {
-  width: 52px; height: 52px;
-  border: 1px solid var(--gold);
-  background: #0b1120;
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0; z-index: 1;
-  transition: background 0.3s;
-}
-.svc-tl-item:hover .svc-tl-icon { background: rgba(201,168,76,0.08); }
-.svc-tl-icon svg { width: 20px; height: 20px; fill: none; stroke: var(--gold); stroke-width: 1.3; }
-.svc-tl-line {
-  flex: 1; width: 1px; background: rgba(201,168,76,0.18); margin-top: 0;
-}
-.svc-tl-item:last-child .svc-tl-line { display: none; }
-
-.svc-tl-name {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 22px; font-weight: 400; color: var(--gold-l);
-  letter-spacing: 0.06em; margin-bottom: 10px; line-height: 1.2;
-}
-.svc-tl-desc {
-  font-size: 13px; font-weight: 300; color: var(--gray);
-  line-height: 1.85;
-}
-.svc-tl-tags {
-  display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px;
-}
-.svc-tl-item:nth-child(odd) .svc-tl-tags { justify-content: flex-end; }
-.svc-tl-tag {
-  font-size: 9px; letter-spacing: 0.12em; color: var(--gold);
-  border: 0.5px solid rgba(201,168,76,0.3); padding: 4px 11px;
-  transition: border-color 0.3s;
-}
-.svc-tl-item:hover .svc-tl-tag { border-color: rgba(201,168,76,0.6); }
-
-/* ── BANDE DEVIS ── */
-.svc-devis-band {
-  padding: 70px 5vw; text-align: center;
-  background: var(--navy2);
-  
-}
-.svc-devis-quote {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(20px, 3vw, 28px); font-weight: 300; font-style: italic;
-  color: var(--gold-l); max-width: 600px; margin: 0 auto 32px;
-  line-height: 1.5;
-}
-.svc-devis-sub {
-  font-size: 11px; letter-spacing: 0.25em; color: var(--gray);
-  margin-bottom: 30px;
-}
-.svc-devis-cta {
-  font-size: 10px; letter-spacing: 0.28em; color: var(--navy);
-  background: var(--gold); padding: 15px 36px;
-  text-decoration: none; transition: background 0.3s; display: inline-block;
-}
-.svc-devis-cta:hover { background: var(--gold-l); }
-
-/* RESPONSIVE */
-@media(max-width:760px){
-  .svc-tl-item {
-    grid-template-columns: 40px 1fr;
-  }
-  .svc-tl-item:nth-child(odd) .svc-tl-left,
-  .svc-tl-item:nth-child(even) .svc-tl-left { display: none; }
-  .svc-tl-item:nth-child(odd) .svc-tl-center,
-  .svc-tl-item:nth-child(even) .svc-tl-center { order: 1; }
-  .svc-tl-item:nth-child(odd) .svc-tl-right,
-  .svc-tl-item:nth-child(even) .svc-tl-right { order: 2; padding-left: 20px; opacity: 1; pointer-events: all; }
-  .svc-tl-item:nth-child(odd) .svc-tl-left  { opacity: 0; }
-  .svc-tl-icon { width: 40px; height: 40px; }
-  .svc-tl-icon svg { width: 16px; height: 16px; }
-}
+.job-hero{padding:140px 5vw 70px;text-align:center;background:radial-gradient(ellipse 70% 50% at 50% 30%,rgba(201,168,76,0.07) 0%,transparent 70%);}
+.job-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,56px);font-weight:300;color:var(--gold-l);letter-spacing:0.05em;margin-bottom:12px;}
+.jobs-section{padding:70px 5vw;max-width:900px;margin:0 auto;}
+.job-card{background:var(--navy2);border:1px solid rgba(201,168,76,0.12);margin-bottom:16px;overflow:hidden;transition:border-color 0.3s;}
+.job-card:hover{border-color:rgba(201,168,76,0.35);}
+.job-header{display:flex;align-items:center;padding:24px 28px;cursor:pointer;gap:16px;}
+.job-arrow{font-size:18px;color:var(--gold);transition:transform 0.3s;margin-left:auto;flex-shrink:0;}
+.job-arrow.open{transform:rotate(45deg);}
+.job-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;color:var(--gold-l);letter-spacing:0.05em;flex:1;}
+.job-meta{display:flex;gap:8px;flex-wrap:wrap;}
+.job-badge{font-size:8.5px;letter-spacing:0.2em;color:var(--gold);border:0.5px solid rgba(201,168,76,0.35);padding:4px 10px;white-space:nowrap;}
+.job-body{max-height:0;overflow:hidden;transition:max-height 0.45s ease;}
+.job-body.open{max-height:600px;}
+.job-body-inner{padding:0 28px 28px;}
+.job-desc{font-size:13.5px;font-weight:300;color:var(--gray);line-height:1.9;margin-bottom:20px;}
+.job-section-title{font-size:9px;letter-spacing:0.3em;color:var(--gold);font-weight:600;margin-bottom:10px;}
+.job-list{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:20px;}
+.job-list li{font-size:13px;font-weight:300;color:var(--text);display:flex;align-items:flex-start;gap:10px;line-height:1.6;}
+.job-list li::before{content:"";width:4px;height:4px;min-width:4px;background:var(--gold);border-radius:50%;margin-top:7px;flex-shrink:0;}
+.job-apply{display:inline-block;font-size:10px;letter-spacing:0.28em;color:var(--navy);background:var(--gold);padding:12px 28px;text-decoration:none;transition:background 0.3s;margin-top:4px;}
+.job-apply:hover{background:var(--gold-l);}
+.job-divider{height:1px;background:rgba(201,168,76,0.1);margin:0 28px 24px;}
 </style>
 
 </head>
@@ -351,184 +204,184 @@ footer{background:#080e1a;padding:36px 5vw;border-top:1px solid rgba(201,168,76,
   <a href="index.html" class="nav-logo"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgdmlld0JveD0iMCAwIDY4MCA2OTAiIHJvbGU9ImltZyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8dGl0bGUgc3R5bGU9ImZpbGw6cmdiKDAsIDAsIDApO3N0cm9rZTpub25lO2NvbG9yOnJnYigwLCAwLCAwKTtzdHJva2Utd2lkdGg6MXB4O3N0cm9rZS1saW5lY2FwOmJ1dHQ7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO29wYWNpdHk6MTtmb250LWZhbWlseTomcXVvdDtBbnRocm9waWMgU2FucyZxdW90OywgLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAmcXVvdDtTZWdvZSBVSSZxdW90Oywgc2Fucy1zZXJpZjtmb250LXNpemU6MTZweDtmb250LXdlaWdodDo0MDA7dGV4dC1hbmNob3I6c3RhcnQ7ZG9taW5hbnQtYmFzZWxpbmU6YXV0byI+TG9nbyBBcG9nw6llICZhbXA7IENvIFByZXN0aWdlIOKAlCB2ZXJzaW9uIGZ1c2lvbm7DqWU8L3RpdGxlPgogIDxkZXNjIHN0eWxlPSJmaWxsOnJnYigwLCAwLCAwKTtzdHJva2U6bm9uZTtjb2xvcjpyZ2IoMCwgMCwgMCk7c3Ryb2tlLXdpZHRoOjFweDtzdHJva2UtbGluZWNhcDpidXR0O3N0cm9rZS1saW5lam9pbjptaXRlcjtvcGFjaXR5OjE7Zm9udC1mYW1pbHk6JnF1b3Q7QW50aHJvcGljIFNhbnMmcXVvdDssIC1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgJnF1b3Q7U2Vnb2UgVUkmcXVvdDssIHNhbnMtc2VyaWY7Zm9udC1zaXplOjE2cHg7Zm9udC13ZWlnaHQ6NDAwO3RleHQtYW5jaG9yOnN0YXJ0O2RvbWluYW50LWJhc2VsaW5lOmF1dG8iPkxvZ28gY2lyY3VsYWlyZSBibGV1IG1hcmluZSBhdmVjIG1vbm9ncmFtbWUgQSBkb3LDqSwgbm9tIGVuIGNhcGl0YWxlcyBlc3BhY8OpZXMgZXQgc291cy10aXRyZSBQcmVzdGlnZTwvZGVzYz4KCiAgPGRlZnM+CiAgICAKICA8L2RlZnM+CgogIDwhLS0gRm9uZCBub2lyIChzaW11bGVyIGZvbmQgbmV1dHJlKSAtLT4KICA8cmVjdCB3aWR0aD0iNjgwIiBoZWlnaHQ9IjY4MCIgZmlsbD0iIzBlMTYyOSIgc3R5bGU9ImZpbGw6cmdiKDE0LCAyMiwgNDEpO3N0cm9rZTpub25lO2NvbG9yOnJnYigwLCAwLCAwKTtzdHJva2Utd2lkdGg6MXB4O3N0cm9rZS1saW5lY2FwOmJ1dHQ7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO29wYWNpdHk6MTtmb250LWZhbWlseTomcXVvdDtBbnRocm9waWMgU2FucyZxdW90OywgLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAmcXVvdDtTZWdvZSBVSSZxdW90Oywgc2Fucy1zZXJpZjtmb250LXNpemU6MTZweDtmb250LXdlaWdodDo0MDA7dGV4dC1hbmNob3I6c3RhcnQ7ZG9taW5hbnQtYmFzZWxpbmU6YXV0byIvPgoKICA8IS0tIENlcmNsZSBleHTDqXJpZXVyIChib3JkdXJlIGZpbmUgb3IpIC0tPgogIDxjaXJjbGUgY3g9IjM0MCIgY3k9IjM0MCIgcj0iMjk1IiBmaWxsPSJub25lIiBzdHJva2U9IiNDOUE4NEMiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHlsZT0iZmlsbDpub25lO3N0cm9rZTpyZ2IoMjAxLCAxNjgsIDc2KTtjb2xvcjpyZ2IoMCwgMCwgMCk7c3Ryb2tlLXdpZHRoOjEuMnB4O3N0cm9rZS1saW5lY2FwOmJ1dHQ7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO29wYWNpdHk6MTtmb250LWZhbWlseTomcXVvdDtBbnRocm9waWMgU2FucyZxdW90OywgLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAmcXVvdDtTZWdvZSBVSSZxdW90Oywgc2Fucy1zZXJpZjtmb250LXNpemU6MTZweDtmb250LXdlaWdodDo0MDA7dGV4dC1hbmNob3I6c3RhcnQ7ZG9taW5hbnQtYmFzZWxpbmU6YXV0byIvPgoKICA8IS0tIENlcmNsZSByZW1wbGkgYmxldSBtYXJpbmUgLS0+CiAgPGNpcmNsZSBjeD0iMzQwIiBjeT0iMzQwIiByPSIyODIiIGZpbGw9IiMxYTI3NDQiIHN0eWxlPSJmaWxsOnJnYigyNiwgMzksIDY4KTtzdHJva2U6bm9uZTtjb2xvcjpyZ2IoMCwgMCwgMCk7c3Ryb2tlLXdpZHRoOjFweDtzdHJva2UtbGluZWNhcDpidXR0O3N0cm9rZS1saW5lam9pbjptaXRlcjtvcGFjaXR5OjE7Zm9udC1mYW1pbHk6JnF1b3Q7QW50aHJvcGljIFNhbnMmcXVvdDssIC1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgJnF1b3Q7U2Vnb2UgVUkmcXVvdDssIHNhbnMtc2VyaWY7Zm9udC1zaXplOjE2cHg7Zm9udC13ZWlnaHQ6NDAwO3RleHQtYW5jaG9yOnN0YXJ0O2RvbWluYW50LWJhc2VsaW5lOmF1dG8iLz4KCiAgPCEtLSBEZXV4acOobWUgY2VyY2xlIGludMOpcmlldXIgZmluIG9yIC0tPgogIDxjaXJjbGUgY3g9IjM0MCIgY3k9IjM0MCIgcj0iMjY4IiBmaWxsPSJub25lIiBzdHJva2U9IiNDOUE4NEMiIHN0cm9rZS13aWR0aD0iMC43IiBzdHlsZT0iZmlsbDpub25lO3N0cm9rZTpyZ2IoMjAxLCAxNjgsIDc2KTtjb2xvcjpyZ2IoMCwgMCwgMCk7c3Ryb2tlLXdpZHRoOjAuN3B4O3N0cm9rZS1saW5lY2FwOmJ1dHQ7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO29wYWNpdHk6MTtmb250LWZhbWlseTomcXVvdDtBbnRocm9waWMgU2FucyZxdW90OywgLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAmcXVvdDtTZWdvZSBVSSZxdW90Oywgc2Fucy1zZXJpZjtmb250LXNpemU6MTZweDtmb250LXdlaWdodDo0MDA7dGV4dC1hbmNob3I6c3RhcnQ7ZG9taW5hbnQtYmFzZWxpbmU6YXV0byIvPgoKICA8IS0tIE1vbm9ncmFtbWUgQSAtLT4KICA8dGV4dCB4PSIzNDAiIHk9IjMzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZG9taW5hbnQtYmFzZWxpbmU9ImF1dG8iIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMjEwIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjQzlBODRDIiBsZXR0ZXItc3BhY2luZz0iLTQiIHN0eWxlPSJmaWxsOnJnYigyMDEsIDE2OCwgNzYpO3N0cm9rZTpub25lO2NvbG9yOnJnYigwLCAwLCAwKTtzdHJva2Utd2lkdGg6MXB4O3N0cm9rZS1saW5lY2FwOmJ1dHQ7c3Ryb2tlLWxpbmVqb2luOm1pdGVyO29wYWNpdHk6MTtmb250LWZhbWlseTpHZW9yZ2lhLCAmcXVvdDtUaW1lcyBOZXcgUm9tYW4mcXVvdDssIHNlcmlmO2ZvbnQtc2l6ZToyMTBweDtmb250LXdlaWdodDo0MDA7dGV4dC1hbmNob3I6bWlkZGxlO2RvbWluYW50LWJhc2VsaW5lOmF1dG8iPkE8L3RleHQ+CgogIDwhLS0gTGlnbmUgaG9yaXpvbnRhbGUgc8OpcGFyYXRyaWNlIC0tPgogIDxsaW5lIHgxPSIyMjAiIHkxPSIzODUiIHgyPSI0NjAiIHkyPSIzODUiIHN0cm9rZT0iI0M5QTg0QyIgc3Ryb2tlLXdpZHRoPSIwLjgiIHN0eWxlPSJmaWxsOnJnYigwLCAwLCAwKTtzdHJva2U6cmdiKDIwMSwgMTY4LCA3Nik7Y29sb3I6cmdiKDAsIDAsIDApO3N0cm9rZS13aWR0aDowLjhweDtzdHJva2UtbGluZWNhcDpidXR0O3N0cm9rZS1saW5lam9pbjptaXRlcjtvcGFjaXR5OjE7Zm9udC1mYW1pbHk6JnF1b3Q7QW50aHJvcGljIFNhbnMmcXVvdDssIC1hcHBsZS1zeXN0ZW0sIEJsaW5rTWFjU3lzdGVtRm9udCwgJnF1b3Q7U2Vnb2UgVUkmcXVvdDssIHNhbnMtc2VyaWY7Zm9udC1zaXplOjE2cHg7Zm9udC13ZWlnaHQ6NDAwO3RleHQtYW5jaG9yOnN0YXJ0O2RvbWluYW50LWJhc2VsaW5lOmF1dG8iLz4KCiAgPCEtLSBOb20gZGUgbGEgbWFycXVlIC0tPgogIDx0ZXh0IHg9IjM0MCIgeT0iNDI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iR2VvcmdpYSwgJ1RpbWVzIE5ldyBSb21hbicsIHNlcmlmIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNDAwIiBmaWxsPSIjQzlBODRDIiBsZXR0ZXItc3BhY2luZz0iOCIgc3R5bGU9ImZpbGw6cmdiKDIwMSwgMTY4LCA3Nik7c3Ryb2tlOm5vbmU7Y29sb3I6cmdiKDAsIDAsIDApO3N0cm9rZS13aWR0aDoxcHg7c3Ryb2tlLWxpbmVjYXA6YnV0dDtzdHJva2UtbGluZWpvaW46bWl0ZXI7b3BhY2l0eToxO2ZvbnQtZmFtaWx5Okdlb3JnaWEsICZxdW90O1RpbWVzIE5ldyBSb21hbiZxdW90Oywgc2VyaWY7Zm9udC1zaXplOjIycHg7Zm9udC13ZWlnaHQ6NDAwO3RleHQtYW5jaG9yOm1pZGRsZTtkb21pbmFudC1iYXNlbGluZTphdXRvIj5BUE9Hw4lFICZhbXA7IENPPC90ZXh0PgoKICA8IS0tIFNvdXMtdGl0cmUgUHJlc3RpZ2UgLS0+CiAgPHRleHQgeD0iMzQwIiB5PSI0NjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLCAnVGltZXMgTmV3IFJvbWFuJywgc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI0MDAiIGZpbGw9IiM4YTlhYjgiIGxldHRlci1zcGFjaW5nPSI3IiBzdHlsZT0iZmlsbDpyZ2IoMTM4LCAxNTQsIDE4NCk7c3Ryb2tlOm5vbmU7Y29sb3I6cmdiKDAsIDAsIDApO3N0cm9rZS13aWR0aDoxcHg7c3Ryb2tlLWxpbmVjYXA6YnV0dDtzdHJva2UtbGluZWpvaW46bWl0ZXI7b3BhY2l0eToxO2ZvbnQtZmFtaWx5Okdlb3JnaWEsICZxdW90O1RpbWVzIE5ldyBSb21hbiZxdW90Oywgc2VyaWY7Zm9udC1zaXplOjExcHg7Zm9udC13ZWlnaHQ6NDAwO3RleHQtYW5jaG9yOm1pZGRsZTtkb21pbmFudC1iYXNlbGluZTphdXRvIj5QUkVTVElHRTwvdGV4dD4KCjwvc3ZnPg==" alt="Apogée & Co"/><div class="nav-brand">APOGÉE & CO<span>PRESTIGE</span></div></a>
   <ul class="nav-links">
     <li><a href="index.html" data-t="nav_home">Accueil</a></li>
-    <li><a href="conciergerie.html" data-t="nav_concierge">Conciergerie</a></li>
+    <li><a href="immobilier.html" data-t="nav_concierge">Immobilier</a></li>
     <li><a href="hotellerie.html" data-t="nav_hotel">Hôtellerie</a></li>
     <li><a href="evenementiel.html" data-t="nav_event">Événementiel</a></li>
     <li><a href="about.html" data-t="nav_about">À propos</a></li>
-    <li></li>
+    <li><a href="index.html#contact" data-t="nav_contact">Contact</a></li>
   </ul>
   <div class="nav-right">
     <button class="lang-btn" onclick="toggleLang()">EN</button>
-    
     <a href="index.html#contact" class="nav-cta" data-t="nav_cta">Nous contacter</a>
     <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
   </div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="index.html" data-t="nav_home">Accueil</a>
-  <a href="conciergerie.html" data-t="nav_concierge">Conciergerie</a>
+  <a href="immobilier.html" data-t="nav_concierge">Immobilier</a>
   <a href="hotellerie.html" data-t="nav_hotel">Hôtellerie</a>
   <a href="evenementiel.html" data-t="nav_event">Événementiel</a>
   <a href="about.html" data-t="nav_about">À propos</a>
-  
+  <a href="index.html#contact" data-t="nav_contact">Contact</a>
   <button class="lang-btn" onclick="toggleLang()" style="align-self:flex-start;margin-top:8px;">EN</button>
 </div>
 
 <div style="padding-top:72px;">
-
-  <!-- HERO -->
-  <div class="svc-hero">
-    <div class="svc-hero-bg"></div>
-    <div class="svc-hero-grid"></div>
-    <div class="svc-hero-eyebrow" id="svc-eyebrow">ÉVÉNEMENTIEL · PRESTIGE</div>
-    <h1 class="svc-hero-title" id="svc-title">Événementiel</h1>
-    <p class="svc-hero-desc" id="svc-desc">De la première idée au dernier détail, nous orchestrons vos événements avec une exigence absolue. Chaque moment devient une expérience inoubliable.</p>
-    
-    <div style="display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 28px;position:relative;z-index:2;">
+  <div class="job-hero fade-up">
+    <span class="pre" id="offres-pre">CARRIÈRES · APOGÉE & CO</span>
+    <h1 id="offres-title">Nos offres d'emploi</h1>
+    <div style="display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 0;">
       
-      <div style="width:36px;height:1px;background:var(--gold);opacity:0.35;flex-shrink:0;"></div>
-      <div style="width:8px;height:8px;min-width:8px;background:var(--gold);transform:rotate(45deg);opacity:0.8;flex-shrink:0;"></div>
-      <div style="width:36px;height:1px;background:var(--gold);opacity:0.35;flex-shrink:0;"></div>
+      <div style="width:8px;height:8px;background:var(--gold);transform:rotate(45deg);opacity:0.8;"></div>
       
     </div>
-    <a href="index.html#contact" class="svc-hero-cta" data-t="modal_cta">DEMANDER UN DEVIS</a>
+    <p id="offres-subtitle" style="font-size:14px;font-weight:300;color:var(--gray);max-width:540px;margin:24px auto 0;line-height:1.9;">Rejoignez une équipe passionnée par l'excellence du service. Nous recherchons des talents partageant nos valeurs de discrétion, d'exigence et de sens du détail.</p>
   </div>
 
-  <!-- TIMELINE -->
-  <div class="svc-timeline-section">
-    <div class="svc-timeline-inner">
-      <div class="svc-tl-header fade-up">
-        <span class="pre" id="svc-tl-pre">NOS PRESTATIONS</span>
-        <h2 id="svc-tl-title">L'art de créer des instants uniques</h2>
-      </div>
-      <div class="svc-tl-items">
-        
-      <div class="svc-tl-item fade-up" style="animation-delay:0.0s">
-        <div class="svc-tl-left">
-        <div class="svc-tl-name svc-tl-name-0">Mariages & Cérémonies</div>
-        <div class="svc-tl-desc svc-tl-desc-0">Organisation et coordination complète de votre mariage. Un chef de projet dédié vous accompagne de la recherche des prestataires jusqu'à la coordination le jour J.</div>
-        <div class="svc-tl-tags svc-tl-tags-0"><span class="svc-tl-tag">Chef de projet dédié</span><span class="svc-tl-tag">Coordination jour J</span><span class="svc-tl-tag">Prestataires sélectionnés</span></div></div>
-        <div class="svc-tl-center">
-          <div class="svc-tl-dot-wrap">
-            <div class="svc-tl-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2a4 4 0 000 8 4 4 0 000-8zm0 12a4 4 0 000 8 4 4 0 000-8zM2 12a4 4 0 008 0 4 4 0 00-8 0zm12 0a4 4 0 008 0 4 4 0 00-8 0z"/></svg></div>
-            <div class="svc-tl-line"></div>
+  
+  <div class="jobs-section">
+
+    <div class="job-card fade-up">
+      <div class="job-header" onclick="toggleJob(this)">
+        <div>
+          <div class="job-title" id="job-title-0">Concierge Prestige</div>
+          <div class="job-meta" style="margin-top:8px;">
+            <span class="job-badge" id="job-contract-0">CDI</span>
+            <span class="job-badge" id="job-location-0">Paris</span>
+            <span class="job-badge" id="job-type-0">Temps plein</span>
           </div>
         </div>
-        <div class="svc-tl-right">
-        <div class="svc-tl-name svc-tl-name-0">Mariages & Cérémonies</div>
-        <div class="svc-tl-desc svc-tl-desc-0">Organisation et coordination complète de votre mariage. Un chef de projet dédié vous accompagne de la recherche des prestataires jusqu'à la coordination le jour J.</div>
-        <div class="svc-tl-tags svc-tl-tags-0"><span class="svc-tl-tag">Chef de projet dédié</span><span class="svc-tl-tag">Coordination jour J</span><span class="svc-tl-tag">Prestataires sélectionnés</span></div></div>
+        <span class="job-arrow">+</span>
       </div>
-      <div class="svc-tl-item fade-up" style="animation-delay:0.07s">
-        <div class="svc-tl-left">
-        <div class="svc-tl-name svc-tl-name-1">Soirées Privées & Anniversaires</div>
-        <div class="svc-tl-desc svc-tl-desc-1">Soirées d'exception sur-mesure : anniversaires, dîners de prestige, cocktails, soirées à thème. Chaque détail pensé pour surprendre et émerveiller.</div>
-        <div class="svc-tl-tags svc-tl-tags-1"><span class="svc-tl-tag">Concept & thème</span><span class="svc-tl-tag">Décoration</span><span class="svc-tl-tag">Traiteur & animation</span></div></div>
-        <div class="svc-tl-center">
-          <div class="svc-tl-dot-wrap">
-            <div class="svc-tl-icon"><svg viewBox="0 0 24 24"><path d="M12 2l2 7h7l-5.5 4 2 7L12 16l-5.5 4 2-7L3 9h7z"/></svg></div>
-            <div class="svc-tl-line"></div>
-          </div>
+      <div class="job-body">
+        <div class="job-body-inner">
+          <p class="job-desc" id="job-desc-0">Au sein de notre équipe de conciergerie, vous accompagnez notre clientèle haut de gamme au quotidien en anticipant leurs besoins et en coordonnant l'ensemble des prestations demandées.</p>
+          <div class="job-section-title" id="job-missions-title-0">MISSIONS</div>
+          <ul class="job-list" id="job-missions-0">
+            <li>Accueil et suivi personnalisé des clients</li>
+            <li>Coordination des courses, transports et déplacements</li>
+            <li>Gestion administrative et organisationnelle</li>
+            <li>Liaison avec les prestataires et artisans</li>
+            <li>Reporting et suivi des dossiers clients</li>
+          </ul>
+          <div class="job-section-title" id="job-profile-title-0">PROFIL RECHERCHÉ</div>
+          <ul class="job-list" id="job-profile-0">
+            <li>Expérience minimum 2 ans en conciergerie ou hôtellerie de luxe</li>
+            <li>Excellente présentation et sens du service</li>
+            <li>Maîtrise du français et de l'anglais</li>
+            <li>Discrétion, réactivité et polyvalence</li>
+            <li>Permis B indispensable</li>
+          </ul>
+          <a href="about.html" class="job-apply" id="job-apply-0">POSTULER →</a>
         </div>
-        <div class="svc-tl-right">
-        <div class="svc-tl-name svc-tl-name-1">Soirées Privées & Anniversaires</div>
-        <div class="svc-tl-desc svc-tl-desc-1">Soirées d'exception sur-mesure : anniversaires, dîners de prestige, cocktails, soirées à thème. Chaque détail pensé pour surprendre et émerveiller.</div>
-        <div class="svc-tl-tags svc-tl-tags-1"><span class="svc-tl-tag">Concept & thème</span><span class="svc-tl-tag">Décoration</span><span class="svc-tl-tag">Traiteur & animation</span></div></div>
-      </div>
-      <div class="svc-tl-item fade-up" style="animation-delay:0.14s">
-        <div class="svc-tl-left">
-        <div class="svc-tl-name svc-tl-name-2">Événements Corporate</div>
-        <div class="svc-tl-desc svc-tl-desc-2">Séminaires, team buildings, conventions et cocktails d'entreprise. Nous concevons vos événements professionnels en accord avec votre image de marque.</div>
-        <div class="svc-tl-tags svc-tl-tags-2"><span class="svc-tl-tag">Séminaires</span><span class="svc-tl-tag">Team building</span><span class="svc-tl-tag">Cocktails & conventions</span></div></div>
-        <div class="svc-tl-center">
-          <div class="svc-tl-dot-wrap">
-            <div class="svc-tl-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
-            <div class="svc-tl-line"></div>
-          </div>
-        </div>
-        <div class="svc-tl-right">
-        <div class="svc-tl-name svc-tl-name-2">Événements Corporate</div>
-        <div class="svc-tl-desc svc-tl-desc-2">Séminaires, team buildings, conventions et cocktails d'entreprise. Nous concevons vos événements professionnels en accord avec votre image de marque.</div>
-        <div class="svc-tl-tags svc-tl-tags-2"><span class="svc-tl-tag">Séminaires</span><span class="svc-tl-tag">Team building</span><span class="svc-tl-tag">Cocktails & conventions</span></div></div>
-      </div>
-      <div class="svc-tl-item fade-up" style="animation-delay:0.21000000000000002s">
-        <div class="svc-tl-left">
-        <div class="svc-tl-name svc-tl-name-3">Coordination de Prestataires</div>
-        <div class="svc-tl-desc svc-tl-desc-3">Vous disposez de vos propres prestataires ? Nous assurons la coordination complète avant, pendant et après l'événement — votre chef d'orchestre dédié.</div>
-        <div class="svc-tl-tags svc-tl-tags-3"><span class="svc-tl-tag">Briefing prestataires</span><span class="svc-tl-tag">Planning détaillé</span><span class="svc-tl-tag">Gestion imprévus</span></div></div>
-        <div class="svc-tl-center">
-          <div class="svc-tl-dot-wrap">
-            <div class="svc-tl-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
-            <div class="svc-tl-line"></div>
-          </div>
-        </div>
-        <div class="svc-tl-right">
-        <div class="svc-tl-name svc-tl-name-3">Coordination de Prestataires</div>
-        <div class="svc-tl-desc svc-tl-desc-3">Vous disposez de vos propres prestataires ? Nous assurons la coordination complète avant, pendant et après l'événement — votre chef d'orchestre dédié.</div>
-        <div class="svc-tl-tags svc-tl-tags-3"><span class="svc-tl-tag">Briefing prestataires</span><span class="svc-tl-tag">Planning détaillé</span><span class="svc-tl-tag">Gestion imprévus</span></div></div>
-      </div>
-      <div class="svc-tl-item fade-up" style="animation-delay:0.28s">
-        <div class="svc-tl-left">
-        <div class="svc-tl-name svc-tl-name-4">Décoration & Scénographie</div>
-        <div class="svc-tl-desc svc-tl-desc-4">Décoration florale, mobilier événementiel, éclairage d'ambiance. Nous transformons chaque espace en lieu de réception d'exception.</div>
-        <div class="svc-tl-tags svc-tl-tags-4"><span class="svc-tl-tag">Décoration florale</span><span class="svc-tl-tag">Mobilier & éclairage</span><span class="svc-tl-tag">Scénographie</span></div></div>
-        <div class="svc-tl-center">
-          <div class="svc-tl-dot-wrap">
-            <div class="svc-tl-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2a4 4 0 000 8 4 4 0 000-8zm0 12a4 4 0 000 8 4 4 0 000-8zM2 12a4 4 0 008 0 4 4 0 00-8 0zm12 0a4 4 0 008 0 4 4 0 00-8 0z"/></svg></div>
-            <div class="svc-tl-line"></div>
-          </div>
-        </div>
-        <div class="svc-tl-right">
-        <div class="svc-tl-name svc-tl-name-4">Décoration & Scénographie</div>
-        <div class="svc-tl-desc svc-tl-desc-4">Décoration florale, mobilier événementiel, éclairage d'ambiance. Nous transformons chaque espace en lieu de réception d'exception.</div>
-        <div class="svc-tl-tags svc-tl-tags-4"><span class="svc-tl-tag">Décoration florale</span><span class="svc-tl-tag">Mobilier & éclairage</span><span class="svc-tl-tag">Scénographie</span></div></div>
-      </div>
       </div>
     </div>
+
+    <div class="job-card fade-up">
+      <div class="job-header" onclick="toggleJob(this)">
+        <div>
+          <div class="job-title" id="job-title-1">Chef de Projet Événementiel</div>
+          <div class="job-meta" style="margin-top:8px;">
+            <span class="job-badge" id="job-contract-1">CDI</span>
+            <span class="job-badge" id="job-location-1">Paris</span>
+            <span class="job-badge" id="job-type-1">Cadre</span>
+          </div>
+        </div>
+        <span class="job-arrow">+</span>
+      </div>
+      <div class="job-body">
+        <div class="job-body-inner">
+          <p class="job-desc" id="job-desc-1">Vous concevez et orchestrez des événements d'exception — mariages, soirées privées, événements corporate — en garantissant une expérience irréprochable pour nos clients.</p>
+          <div class="job-section-title" id="job-missions-title-1">MISSIONS</div>
+          <ul class="job-list" id="job-missions-1">
+            <li>Brief client et conception du projet événementiel</li>
+            <li>Sélection et coordination des prestataires</li>
+            <li>Gestion du budget et des délais</li>
+            <li>Coordination le jour J et gestion des imprévus</li>
+            <li>Débrief post-événement et suivi de satisfaction</li>
+          </ul>
+          <div class="job-section-title" id="job-profile-title-1">PROFIL RECHERCHÉ</div>
+          <ul class="job-list" id="job-profile-1">
+            <li>Expérience 3 ans minimum en événementiel premium ou luxe</li>
+            <li>Capacité à gérer plusieurs projets simultanément</li>
+            <li>Créativité, rigueur et sens aigu du détail</li>
+            <li>Réseau de prestataires dans le secteur événementiel</li>
+            <li>Maîtrise de l'anglais</li>
+          </ul>
+          <a href="about.html" class="job-apply" id="job-apply-1">POSTULER →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="job-card fade-up">
+      <div class="job-header" onclick="toggleJob(this)">
+        <div>
+          <div class="job-title" id="job-title-2">Agent d'Entretien Hôtelier</div>
+          <div class="job-meta" style="margin-top:8px;">
+            <span class="job-badge" id="job-contract-2">CDI</span>
+            <span class="job-badge" id="job-location-2">Paris & environs</span>
+            <span class="job-badge" id="job-type-2">Temps plein</span>
+          </div>
+        </div>
+        <span class="job-arrow">+</span>
+      </div>
+      <div class="job-body">
+        <div class="job-body-inner">
+          <p class="job-desc" id="job-desc-2">Vous intervenez dans des établissements hôteliers partenaires pour assurer l'entretien des chambres et espaces communs selon les standards hôteliers internationaux.</p>
+          <div class="job-section-title" id="job-missions-title-2">MISSIONS</div>
+          <ul class="job-list" id="job-missions-2">
+            <li>Nettoyage et mise en état des chambres selon protocole hôtelier</li>
+            <li>Entretien des espaces communs</li>
+            <li>Mise en place du linge hôtelier</li>
+            <li>Contrôle qualité avant remise des chambres</li>
+            <li>Remontée des anomalies techniques</li>
+          </ul>
+          <div class="job-section-title" id="job-profile-title-2">PROFIL RECHERCHÉ</div>
+          <ul class="job-list" id="job-profile-2">
+            <li>Expérience en hôtellerie ou services à domicile</li>
+            <li>Rigueur, discrétion et sens du détail</li>
+            <li>Permis B souhaité</li>
+            <li>Ponctualité et professionnalisme</li>
+          </ul>
+          <a href="about.html" class="job-apply" id="job-apply-2">POSTULER →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="job-card fade-up">
+      <div class="job-header" onclick="toggleJob(this)">
+        <div>
+          <div class="job-title" id="job-title-3">Candidature Spontanée</div>
+          <div class="job-meta" style="margin-top:8px;">
+            <span class="job-badge" id="job-contract-3">Tout profil</span>
+            <span class="job-badge" id="job-type-3">Tous contrats</span>
+          </div>
+        </div>
+        <span class="job-arrow">+</span>
+      </div>
+      <div class="job-body">
+        <div class="job-body-inner">
+          <p class="job-desc" id="job-desc-3">Votre profil ne correspond pas exactement à nos offres ? Envoyez-nous votre candidature spontanée. Nous sommes toujours à la recherche de talents partageant notre passion pour l'excellence.</p>
+          <div class="job-section-title" id="job-missions-title-3">CE QUE NOUS RECHERCHONS</div>
+          <ul class="job-list" id="job-missions-3">
+            <li>Sens aigu du service et orientation client</li>
+            <li>Discrétion et professionnalisme exemplaires</li>
+            <li>Capacité d'adaptation et polyvalence</li>
+            <li>Passion pour l'excellence et le luxe</li>
+          </ul>
+          <a href="about.html" class="job-apply" id="job-apply-3">ENVOYER MA CANDIDATURE →</a>
+        </div>
+      </div>
+    </div>
+
   </div>
 
-  <!-- DEVIS BAND -->
-  <div class="svc-devis-band">
-    
-    <p class="svc-devis-sub" data-t="modal_badge">★ EXPÉRIENCE PREMIUM GARANTIE</p>
-    <a href="index.html#contact" class="svc-devis-cta" data-t="modal_cta">DEMANDER UN DEVIS PERSONNALISÉ</a>
+  <!-- CTA bas de page -->
+  <div style="text-align:center;padding:60px 5vw;background:var(--navy2);">
+    <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(20px,3vw,28px);font-weight:300;font-style:italic;color:var(--gold-l);margin-bottom:20px;"><span id="offres-quote">"Rejoignez une équipe où chaque détail compte."</span></p>
+    <a href="about.html" id="offres-cta" style="font-size:10px;letter-spacing:0.28em;color:var(--navy);background:var(--gold);padding:14px 32px;text-decoration:none;display:inline-block;transition:background 0.3s;">POSTULER MAINTENANT</a>
   </div>
-
 </div>
-
-<script>
-const PAGE_T={fr:{hero_eyebrow:"ÉVÉNEMENTIEL · PRESTIGE",hero_title:"Événementiel",hero_desc:"De la première idée au dernier détail, nous orchestrons vos événements avec une exigence absolue. Chaque moment devient une expérience inoubliable.",tl_pre:"NOS PRESTATIONS",tl_title:"L'art de créer des instants uniques",quote:"",names:["Mariages & Cérémonies","Soirées Privées & Anniversaires","Événements Corporate","Coordination de Prestataires","Décoration & Scénographie"],descs:["Organisation et coordination complète de votre mariage. Un chef de projet dédié vous accompagne de la recherche des prestataires au jour J.","Soirées d'exception sur-mesure : anniversaires, dîners de prestige, cocktails, soirées à thème. Chaque détail pensé pour surprendre.","Séminaires, team buildings, conventions et cocktails d'entreprise. Nous concevons vos événements en accord avec votre image de marque.","Vous disposez de vos propres prestataires ? Nous assurons la coordination complète avant, pendant et après l'événement.","Décoration florale, mobilier événementiel, éclairage d'ambiance. Nous transformons chaque espace en lieu de réception d'exception."],tags:[["Chef de projet dédié","Coordination jour J","Prestataires sélectionnés"],["Concept & thème","Décoration","Traiteur & animation"],["Séminaires","Team building","Cocktails & conventions"],["Briefing prestataires","Planning détaillé","Gestion imprévus"],["Décoration florale","Mobilier & éclairage","Scénographie"]]},en:{hero_eyebrow:"EVENTS · PRESTIGE",hero_title:"Events",hero_desc:"From the first idea to the last detail, we orchestrate your events with absolute precision. Every moment becomes an unforgettable experience.",tl_pre:"OUR SERVICES",tl_title:"The art of creating unique moments",quote:"",names:["Weddings & Ceremonies","Private Parties & Birthdays","Corporate Events","Supplier Coordination","Decoration & Staging"],descs:["Full organisation and coordination of your wedding. A dedicated project manager accompanies you from sourcing suppliers to coordinating on the day.","Bespoke exceptional evenings: birthdays, prestigious dinners, cocktails, themed parties. Every detail crafted to surprise and delight.","Seminars, team buildings, conventions and corporate cocktails. We design your professional events in line with your brand image.","You have your own suppliers? We provide full coordination before, during and after the event.","Floral decoration, event furniture, ambient lighting. We transform any space into an exceptional reception venue."],tags:[["Dedicated project manager","Day-of coordination","Curated suppliers"],["Concept & theme","Decoration","Catering & entertainment"],["Seminars","Team building","Cocktails & conventions"],["Supplier briefing","Detailed planning","Contingency management"],["Floral decoration","Furniture & lighting","Staging"]]}};
-function applyPageT(l){
-  const p=PAGE_T[l]||PAGE_T.fr;
-  const g=id=>document.getElementById(id);
-  if(g("svc-eyebrow"))g("svc-eyebrow").textContent=p.hero_eyebrow;
-  if(g("svc-title"))g("svc-title").textContent=p.hero_title;
-  if(g("svc-desc"))g("svc-desc").textContent=p.hero_desc;
-  if(g("svc-tl-pre"))g("svc-tl-pre").textContent=p.tl_pre;
-  if(g("svc-tl-title"))g("svc-tl-title").textContent=p.tl_title;
-  if(g("svc-quote")&&p.quote)g("svc-quote").textContent=p.quote;
-  p.names.forEach((n,i)=>{
-    document.querySelectorAll(".svc-tl-name-"+i).forEach(el=>el.textContent=n);
-    document.querySelectorAll(".svc-tl-desc-"+i).forEach(el=>el.textContent=p.descs[i]);
-    document.querySelectorAll(".svc-tl-tags-"+i).forEach(el=>{
-      el.innerHTML=p.tags[i].map(t=>"<span class=\"svc-tl-tag\">"+t+"</span>").join("");
-    });
-  });
-}
-
-
-// ── Accrochage setLang après définition ─────────────────────────
-document.addEventListener("DOMContentLoaded",function(){
-  var _orig = (typeof setLang === "function") ? setLang : function(){};
-  window.setLang = function(l){
-    _orig(l);
-    if(typeof applyPageT === "function") applyPageT(l);
-  };
-  if(typeof lang !== "undefined" && typeof applyPageT === "function"){
-    applyPageT(lang);
-  }
-});
-</script>
 <footer>
   <div class="footer-brand">APOGÉE & CO</div>
   <div class="footer-copy" data-t="footer_copy">© 2025 Apogée & Co — SIRET 980 327 670 00017</div>
@@ -546,29 +399,258 @@ document.addEventListener("DOMContentLoaded",function(){
   </div>
 </div>
 <script>
-
-const T={fr:{nav_home:"Accueil",nav_services:"Services",nav_concierge:"Conciergerie",nav_hotel:"Hôtellerie",nav_event:"Événementiel",nav_about:"À propos",nav_legal:"Mentions légales",nav_rgpd:"Données personnelles",nav_cta:"Nous contacter",hero_pre:"PRESTIGE · EXCELLENCE · DISCRÉTION",hero_title:"L’art de vivre<br><em>autrement</em>",hero_sub:"CONCIERGERIE · HÔTELLERIE · ÉVÉNEMENTIEL",hero_btn1:"Découvrir nos services",hero_btn2:"Prendre contact",svc_pre:"NOS EXPERTISES",svc_title:"Trois univers,<br>une seule exigence",svc1_name:"Conciergerie",svc1_sub:"CONCIERGERIE · PRESTIGE",svc1_desc:"Un service sur-mesure pour simplifier votre quotidien.",svc1_items:["Courses & approvisionnement","Transport & déplacements","Ménage & linge","Assistance administrative","Gestion locative","Petits travaux"],svc2_name:"Hôtellerie",svc2_sub:"SERVICES HÔTELIERS · PRESTIGE",svc2_desc:"Des prestations haut de gamme pour les établissements hôteliers.",svc2_items:["Accueil & réception","Ménage chambres","Restauration","Bien-être & spa"],svc3_name:"Événementiel",svc3_sub:"ÉVÉNEMENTIEL · PRESTIGE",svc3_desc:"De la conception à la réalisation, vos événements orchestrés à la perfection.",svc3_items:["Mariages & cérémonies","Événements corporate","Soirées privées","Coordination"],svc_more:"EN SAVOIR PLUS",about_pre:"NOTRE HISTOIRE",about_title:"L’excellence<br>au service<br>de votre vie",about_quote:'"Nous ne proposons pas simplement des services."',about_p1:"Apogée & Co est née d’une conviction profonde.",about_p2:"De la gestion quotidienne à l’organisation d’événements d’exception.",val1_t:"EXCELLENCE",val1_d:"Chaque prestation réalisée avec le plus haut niveau d’exigence.",val2_t:"DISCRÉTION",val2_d:"Votre vie privée est notre priorité absolue.",val3_t:"DISPONIBILITÉ",val3_d:"Un accompagnement 7j/7 pour toutes vos demandes.",val4_t:"SUR-MESURE",val4_d:"Chaque service personnalisé selon vos préférences.",contact_pre:"NOUS CONTACTER",contact_title:"Parlons de<br>votre projet",f_name:"NOM",f_email:"EMAIL",f_phone:"TÉLÉPHONE",f_service:"SERVICE SOUHAITÉ",f_service_ph:"Conciergerie / Hôtellerie / Événementiel",f_msg:"VOTRE MESSAGE",f_msg_ph:"Décrivez votre projet ou votre demande...",f_submit:"ENVOYER LE MESSAGE",f_sending:"ENVOI EN COURS...",f_success:"✓ Message envoyé.",f_error:"ERREUR",footer_copy:"© 2025 Apogée & Co — SIRET 980 327 670 00017",cookie_text:"Nous utilisons des cookies essentiels.",cookie_more:"En savoir plus",cookie_refuse:"REFUSER",cookie_accept:"ACCEPTER",cookie_customize:"Personnaliser",modal_tarif:"TARIF",modal_zone:"ZONE",modal_delai:"DÉLAI",modal_zone_val:"International",modal_tarif_val:"Sur devis personnalisé",modal_badge:"★ EXPÉRIENCE PREMIUM GARANTIE",modal_prestations:"NOS PRESTATIONS",modal_cta:"DEMANDER UN DEVIS PERSONNALISÉ",modal_delai_c:"Intervention sous 48h",modal_delai_h:"Sur planification",modal_delai_e:"Sur planification",page_concierge_pre:"CONCIERGERIE PRESTIGE",page_concierge_title:"Nos services de conciergerie",page_hotel_pre:"HÔTELLERIE PRESTIGE",page_hotel_title:"Nos services hôteliers",page_event_pre:"ÉVÉNEMENTIEL PRESTIGE",page_event_title:"Nos services événementiels",page_about_pre:"APOGÉE & CO",page_about_title:"À propos de nous",zone_label:"",zone_val:"",lang_btn:"EN"},en:{nav_home:"Home",nav_concierge:"Concierge",nav_hotel:"Hospitality",nav_event:"Events",nav_about:"About",nav_legal:"Legal notice",nav_rgpd:"Privacy policy",nav_cta:"Contact us",hero_pre:"PRESTIGE · EXCELLENCE · DISCRETION",hero_title:"The art of living<br><em>differently</em>",hero_sub:"CONCIERGE · HOSPITALITY · EVENTS",hero_btn1:"Discover our services",hero_btn2:"Get in touch",svc_pre:"OUR EXPERTISE",svc_title:"Three worlds,<br>one standard",svc1_name:"Concierge",svc1_sub:"CONCIERGE · PRESTIGE",svc1_desc:"A bespoke service to simplify your daily life.",svc1_items:["Grocery & provisioning","Transportation","Cleaning & laundry","Administrative assistance","Property management","Minor repairs"],svc2_name:"Hospitality",svc2_sub:"HOTEL SERVICES · PRESTIGE",svc2_desc:"Premium hospitality services for demanding establishments.",svc2_items:["Guest welcome","Room cleaning","Catering","Wellness & spa"],svc3_name:"Events",svc3_sub:"EVENTS · PRESTIGE",svc3_desc:"From concept to execution, your events orchestrated to perfection.",svc3_items:["Weddings & ceremonies","Corporate events","Private parties","Full coordination"],svc_more:"LEARN MORE",about_pre:"OUR STORY",about_title:"Excellence<br>at the service<br>of your life",about_quote:'"We craft experiences that last."',about_p1:"Born from a deep conviction: every client deserves unique attention.",about_p2:"From daily management to exceptional events, your trusted partner.",val1_t:"EXCELLENCE",val1_d:"Every service delivered with the highest standards.",val2_t:"DISCRETION",val2_d:"Your privacy is our absolute priority.",val3_t:"AVAILABILITY",val3_d:"Support 7 days a week for all your requests.",val4_t:"BESPOKE",val4_d:"Every service personalised to your preferences.",contact_pre:"CONTACT US",contact_title:"Let us talk about<br>your project",f_name:"NAME",f_email:"EMAIL",f_phone:"PHONE",f_service:"SERVICE REQUESTED",f_service_ph:"Concierge / Hospitality / Events",f_msg:"YOUR MESSAGE",f_msg_ph:"Describe your project...",f_submit:"SEND MESSAGE",f_sending:"SENDING...",f_success:"✓ Message sent.",f_error:"ERROR",footer_copy:"© 2025 Apogée & Co — SIRET 980 327 670 00017",cookie_text:"We use essential cookies.",cookie_more:"Learn more",cookie_refuse:"DECLINE",cookie_accept:"ACCEPT",cookie_customize:"Customise",modal_tarif:"PRICE",modal_zone:"AREA",modal_delai:"LEAD TIME",modal_zone_val:"International",modal_tarif_val:"Custom quote",modal_badge:"★ PREMIUM EXPERIENCE GUARANTEED",modal_prestations:"OUR SERVICES",modal_cta:"REQUEST A CUSTOM QUOTE",modal_delai_c:"Within 48 hours",modal_delai_h:"Upon scheduling",modal_delai_e:"Upon scheduling",page_concierge_pre:"PRESTIGE CONCIERGE",page_concierge_title:"Our concierge services",page_hotel_pre:"PRESTIGE HOSPITALITY",page_hotel_title:"Our hotel services",page_event_pre:"PRESTIGE EVENTS",page_event_title:"Our event services",page_about_pre:"APOGÉE & CO",page_about_title:"About us",zone_label:"",zone_val:"",lang_btn:"FR"}};
+const T={fr:{nav_home:"Accueil",nav_services:"Services",nav_concierge:"Immobilier",nav_hotel:"Hôtellerie",nav_event:"Événementiel",nav_about:"À propos",nav_contact:"Contact",nav_legal:"Mentions légales",nav_rgpd:"Données personnelles",nav_cta:"Nous contacter",hero_pre:"PRESTIGE · EXCELLENCE · DISCRÉTION",hero_title:"L’art de vivre<br><em>autrement</em>",hero_sub:"IMMOBILIER · HÔTELLERIE · ÉVÉNEMENTIEL",hero_btn1:"Découvrir nos services",hero_btn2:"Prendre contact",svc_pre:"NOS EXPERTISES",svc_title:"Trois univers,<br>une seule exigence",svc1_name:"Immobilier",svc1_sub:"IMMOBILIER · PRESTIGE",svc1_desc:"Conseil immobilier, valorisation des biens, accompagnement des propriétaires et intendance de propriétés.",svc1_items:["Conseil immobilier","Valorisation des biens","Accompagnement des propriétaires","Intendance de propriétés"],svc2_name:"Hôtellerie",svc2_sub:"SERVICES HÔTELIERS · PRESTIGE",svc2_desc:"Des prestations haut de gamme pour les établissements hôteliers.",svc2_items:["Accueil & réception","Ménage chambres","Restauration","Bien-être & spa"],svc3_name:"Événementiel",svc3_sub:"ÉVÉNEMENTIEL · PRESTIGE",svc3_desc:"De la conception à la réalisation, vos événements orchestrés à la perfection.",svc3_items:["Mariages & cérémonies","Événements corporate","Soirées privées","Coordination"],svc_more:"EN SAVOIR PLUS",about_pre:"NOTRE HISTOIRE",about_title:"L’excellence<br>au service<br>de votre vie",about_quote:'"Nous ne proposons pas simplement des services."',about_p1:"Apogée & Co est née d’une conviction profonde.",about_p2:"De la gestion quotidienne à l’organisation d’événements d’exception.",val1_t:"EXCELLENCE",val1_d:"Chaque prestation réalisée avec le plus haut niveau d’exigence.",val2_t:"DISCRÉTION",val2_d:"Votre vie privée est notre priorité absolue.",val3_t:"DISPONIBILITÉ",val3_d:"Un accompagnement 7j/7 pour toutes vos demandes.",val4_t:"SUR-MESURE",val4_d:"Chaque service personnalisé selon vos préférences.",contact_pre:"NOUS CONTACTER",contact_title:"Parlons de<br>votre projet",f_name:"NOM",f_email:"EMAIL",f_phone:"TÉLÉPHONE",f_service:"SERVICE SOUHAITÉ",f_service_ph:"Immobilier / Hôtellerie / Événementiel",f_msg:"VOTRE MESSAGE",f_msg_ph:"Décrivez votre projet ou votre demande...",f_submit:"ENVOYER LE MESSAGE",f_sending:"ENVOI EN COURS...",f_success:"✓ Message envoyé.",f_error:"ERREUR",footer_copy:"© 2025 Apogée & Co — SIRET 980 327 670 00017",cookie_text:"Nous utilisons des cookies essentiels.",cookie_more:"En savoir plus",cookie_refuse:"REFUSER",cookie_accept:"ACCEPTER",cookie_customize:"Personnaliser",modal_tarif:"TARIF",modal_zone:"ZONE",modal_delai:"DÉLAI",modal_zone_val:"International",modal_tarif_val:"Sur devis personnalisé",modal_badge:"★ EXPÉRIENCE PREMIUM GARANTIE",modal_prestations:"NOS PRESTATIONS",modal_cta:"DEMANDER UN DEVIS PERSONNALISÉ",modal_delai_c:"Intervention sous 48h",modal_delai_h:"Sur planification",modal_delai_e:"Sur planification",page_concierge_pre:"IMMOBILIER PRESTIGE",page_concierge_title:"Nos services immobiliers",page_hotel_pre:"HÔTELLERIE PRESTIGE",page_hotel_title:"Nos services hôteliers",page_event_pre:"ÉVÉNEMENTIEL PRESTIGE",page_event_title:"Nos services événementiels",page_about_pre:"APOGÉE & CO",page_about_title:"À propos de nous",zone_label:"",zone_val:"",lang_btn:"EN"},en:{nav_home:"Home",nav_concierge:"Real Estate",nav_hotel:"Hospitality",nav_event:"Events",nav_about:"About",nav_contact:"Contact",nav_legal:"Legal notice",nav_rgpd:"Privacy policy",nav_cta:"Contact us",hero_pre:"PRESTIGE · EXCELLENCE · DISCRETION",hero_title:"The art of living<br><em>differently</em>",hero_sub:"REAL ESTATE · HOSPITALITY · EVENTS",hero_btn1:"Discover our services",hero_btn2:"Get in touch",svc_pre:"OUR EXPERTISE",svc_title:"Three worlds,<br>one standard",svc1_name:"Real Estate",svc1_sub:"REAL ESTATE · PRESTIGE",svc1_desc:"Real estate advisory, property enhancement, owner support and property stewardship.",svc1_items:["Real estate advisory","Property enhancement","Owner support","Property stewardship"],svc2_name:"Hospitality",svc2_sub:"HOTEL SERVICES · PRESTIGE",svc2_desc:"Premium hospitality services for demanding establishments.",svc2_items:["Guest welcome","Room cleaning","Catering","Wellness & spa"],svc3_name:"Events",svc3_sub:"EVENTS · PRESTIGE",svc3_desc:"From concept to execution, your events orchestrated to perfection.",svc3_items:["Weddings & ceremonies","Corporate events","Private parties","Full coordination"],svc_more:"LEARN MORE",about_pre:"OUR STORY",about_title:"Excellence<br>at the service<br>of your life",about_quote:'"We craft experiences that last."',about_p1:"Born from a deep conviction: every client deserves unique attention.",about_p2:"From daily management to exceptional events, your trusted partner.",val1_t:"EXCELLENCE",val1_d:"Every service delivered with the highest standards.",val2_t:"DISCRETION",val2_d:"Your privacy is our absolute priority.",val3_t:"AVAILABILITY",val3_d:"Support 7 days a week for all your requests.",val4_t:"BESPOKE",val4_d:"Every service personalised to your preferences.",contact_pre:"CONTACT US",contact_title:"Let us talk about<br>your project",f_name:"NAME",f_email:"EMAIL",f_phone:"PHONE",f_service:"SERVICE REQUESTED",f_service_ph:"Real Estate / Hospitality / Events",f_msg:"YOUR MESSAGE",f_msg_ph:"Describe your project...",f_submit:"SEND MESSAGE",f_sending:"SENDING...",f_success:"✓ Message sent.",f_error:"ERROR",footer_copy:"© 2025 Apogée & Co — SIRET 980 327 670 00017",cookie_text:"We use essential cookies.",cookie_more:"Learn more",cookie_refuse:"DECLINE",cookie_accept:"ACCEPT",cookie_customize:"Customise",modal_tarif:"PRICE",modal_zone:"AREA",modal_delai:"LEAD TIME",modal_zone_val:"International",modal_tarif_val:"Custom quote",modal_badge:"★ PREMIUM EXPERIENCE GUARANTEED",modal_prestations:"OUR SERVICES",modal_cta:"REQUEST A CUSTOM QUOTE",modal_delai_c:"Within 48 hours",modal_delai_h:"Upon scheduling",modal_delai_e:"Upon scheduling",page_concierge_pre:"PRESTIGE REAL ESTATE",page_concierge_title:"Our real estate services",page_hotel_pre:"PRESTIGE HOSPITALITY",page_hotel_title:"Our hotel services",page_event_pre:"PRESTIGE EVENTS",page_event_title:"Our event services",page_about_pre:"APOGÉE & CO",page_about_title:"About us",zone_label:"",zone_val:"",lang_btn:"FR"}};
 let lang=localStorage.getItem("apogee_lang")||"fr";
 function t(k){return T[lang][k]||T.fr[k]||k;}
 function setLang(l){lang=l;localStorage.setItem("apogee_lang",l);document.querySelectorAll("[data-t]").forEach(el=>{const k=el.getAttribute("data-t");if(el.tagName==="INPUT"||el.tagName==="TEXTAREA")el.placeholder=t(k);else if(el.hasAttribute("data-html"))el.innerHTML=t(k);else el.textContent=t(k);});document.querySelectorAll("[data-t-list]").forEach(el=>{const k=el.getAttribute("data-t-list");const items=t(k);if(Array.isArray(items))el.innerHTML=items.map(i=>"<li>"+i+"</li>").join("");});document.querySelectorAll(".lang-btn").forEach(b=>b.textContent=t("lang_btn"));}
 function toggleLang(){setLang(lang==="fr"?"en":"fr");}
-
-document.addEventListener('DOMContentLoaded',()=>{
+document.addEventListener("DOMContentLoaded",()=>{
   setLang(lang);
-  window.addEventListener('scroll',()=>document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>50));
-  const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:0.1});
-  document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
-  if(!localStorage.getItem('cookie_consent_v2'))setTimeout(()=>{const b=document.getElementById('cookie-banner');if(b)b.style.transform='translateY(0)';},1000);
-  const path=window.location.pathname.split('/').pop()||'index.html';
-  document.querySelectorAll('.nav-links a,.mobile-menu a').forEach(a=>{if(a.getAttribute('href')===path||a.getAttribute('href').split('#')[0]===path)a.classList.add('active');});
+  window.addEventListener("scroll",()=>document.getElementById("mainNav").classList.toggle("scrolled",window.scrollY>50));
+  const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add("visible");});},{threshold:0.1});
+  document.querySelectorAll(".fade-up").forEach(el=>obs.observe(el));
+  if(!localStorage.getItem("cookie_consent_v2"))setTimeout(()=>{const b=document.getElementById("cookie-banner");if(b)b.style.transform="translateY(0)";},1000);
+  const path=window.location.pathname.split("/").pop()||"index.html";
+  document.querySelectorAll(".nav-links a,.mobile-menu a").forEach(a=>{if(a.getAttribute("href")===path)a.classList.add("active");});
 });
-function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
-function acceptCookies(){localStorage.setItem('cookie_consent_v2',JSON.stringify({v:'1.0',ts:new Date().toISOString(),a:true}));document.getElementById('cookie-banner').style.transform='translateY(100%)';}
-function refuseCookies(){localStorage.setItem('cookie_consent_v2',JSON.stringify({v:'1.0',ts:new Date().toISOString(),a:false}));document.getElementById('cookie-banner').style.transform='translateY(100%)';}
-function openModal(id){document.getElementById('modal-'+id).classList.add('open');document.body.style.overflow='hidden';}
-function closeModal(id){document.getElementById('modal-'+id).classList.remove('open');document.body.style.overflow='';}
-function closeOnOverlay(e,id){if(e.target===e.currentTarget)closeModal(id);}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')['conciergerie','hotellerie','evenementiel'].forEach(closeModal);});
+function toggleMenu(){document.getElementById("mobileMenu").classList.toggle("open");}
+function acceptCookies(){localStorage.setItem("cookie_consent_v2",JSON.stringify({v:"1.0",ts:new Date().toISOString(),a:true}));document.getElementById("cookie-banner").style.transform="translateY(100%)";}
+function refuseCookies(){localStorage.setItem("cookie_consent_v2",JSON.stringify({v:"1.0",ts:new Date().toISOString(),a:false}));document.getElementById("cookie-banner").style.transform="translateY(100%)";}
+
+const OFFRES_T = {
+  "fr": {
+    "pre": "CARRIÈRES · APOGÉE & CO",
+    "title": "Nos offres d'emploi",
+    "subtitle": "Rejoignez une équipe passionnée par l'excellence du service. Nous recherchons des talents partageant nos valeurs de discrétion, d'exigence et de sens du détail.",
+    "cta_bottom": "POSTULER MAINTENANT",
+    "quote_bottom": "\"Rejoignez une équipe où chaque détail compte.\"",
+    "jobs": [
+      {
+        "title": "Concierge Prestige",
+        "contract": "CDI",
+        "location": "Paris",
+        "type": "Temps plein",
+        "desc": "Au sein de notre équipe de conciergerie, vous accompagnez notre clientèle haut de gamme au quotidien en anticipant leurs besoins et en coordonnant l'ensemble des prestations demandées.",
+        "missions_title": "MISSIONS",
+        "profile_title": "PROFIL RECHERCHÉ",
+        "missions": [
+          "Accueil et suivi personnalisé des clients",
+          "Coordination des courses, transports et déplacements",
+          "Gestion administrative et organisationnelle",
+          "Liaison avec les prestataires et artisans",
+          "Reporting et suivi des dossiers clients"
+        ],
+        "profile": [
+          "Expérience minimum 2 ans en conciergerie ou hôtellerie de luxe",
+          "Excellente présentation et sens du service",
+          "Maîtrise du français et de l'anglais",
+          "Discrétion, réactivité et polyvalence",
+          "Permis B indispensable"
+        ],
+        "apply": "POSTULER →"
+      },
+      {
+        "title": "Chef de Projet Événementiel",
+        "contract": "CDI",
+        "location": "Paris",
+        "type": "Cadre",
+        "desc": "Vous concevez et orchestrez des événements d'exception — mariages, soirées privées, événements corporate — en garantissant une expérience irréprochable pour nos clients.",
+        "missions_title": "MISSIONS",
+        "profile_title": "PROFIL RECHERCHÉ",
+        "missions": [
+          "Brief client et conception du projet événementiel",
+          "Sélection et coordination des prestataires",
+          "Gestion du budget et des délais",
+          "Coordination le jour J et gestion des imprévus",
+          "Débrief post-événement et suivi de satisfaction"
+        ],
+        "profile": [
+          "Expérience 3 ans minimum en événementiel premium ou luxe",
+          "Capacité à gérer plusieurs projets simultanément",
+          "Créativité, rigueur et sens aigu du détail",
+          "Réseau de prestataires dans le secteur événementiel",
+          "Maîtrise de l'anglais"
+        ],
+        "apply": "POSTULER →"
+      },
+      {
+        "title": "Agent d'Entretien Hôtelier",
+        "contract": "CDI",
+        "location": "Paris & environs",
+        "type": "Temps plein",
+        "desc": "Vous intervenez dans des établissements hôteliers partenaires pour assurer l'entretien des chambres et espaces communs selon les standards hôteliers internationaux.",
+        "missions_title": "MISSIONS",
+        "profile_title": "PROFIL RECHERCHÉ",
+        "missions": [
+          "Nettoyage et mise en état des chambres selon protocole hôtelier",
+          "Entretien des espaces communs",
+          "Mise en place du linge hôtelier",
+          "Contrôle qualité avant remise des chambres",
+          "Remontée des anomalies techniques"
+        ],
+        "profile": [
+          "Expérience en hôtellerie ou services à domicile",
+          "Rigueur, discrétion et sens du détail",
+          "Permis B souhaité",
+          "Ponctualité et professionnalisme"
+        ],
+        "apply": "POSTULER →"
+      },
+      {
+        "title": "Candidature Spontanée",
+        "contract": "Tout profil",
+        "location": "",
+        "type": "Tous contrats",
+        "desc": "Votre profil ne correspond pas exactement à nos offres ? Envoyez-nous votre candidature spontanée. Nous sommes toujours à la recherche de talents partageant notre passion pour l'excellence.",
+        "missions_title": "CE QUE NOUS RECHERCHONS",
+        "profile_title": "",
+        "missions": [
+          "Sens aigu du service et orientation client",
+          "Discrétion et professionnalisme exemplaires",
+          "Capacité d'adaptation et polyvalence",
+          "Passion pour l'excellence et le luxe"
+        ],
+        "profile": [],
+        "apply": "ENVOYER MA CANDIDATURE →"
+      }
+    ]
+  },
+  "en": {
+    "pre": "CAREERS · APOGÉE & CO",
+    "title": "Job openings",
+    "subtitle": "Join a team passionate about excellence in service. We are looking for talent who share our values of discretion, exigence and attention to detail.",
+    "cta_bottom": "APPLY NOW",
+    "quote_bottom": "\"Join a team where every detail matters.\"",
+    "jobs": [
+      {
+        "title": "Prestige Concierge",
+        "contract": "Permanent",
+        "location": "Paris",
+        "type": "Full time",
+        "desc": "As part of our concierge team, you will accompany our high-end clients on a daily basis, anticipating their needs and coordinating all requested services.",
+        "missions_title": "RESPONSIBILITIES",
+        "profile_title": "REQUIREMENTS",
+        "missions": [
+          "Personalised client welcome and follow-up",
+          "Coordination of grocery, transport and travel",
+          "Administrative and organisational management",
+          "Liaison with suppliers and tradespeople",
+          "Client file reporting and follow-up"
+        ],
+        "profile": [
+          "Minimum 2 years experience in concierge or luxury hospitality",
+          "Excellent presentation and service orientation",
+          "Fluent French and English",
+          "Discretion, responsiveness and versatility",
+          "Driving licence required"
+        ],
+        "apply": "APPLY →"
+      },
+      {
+        "title": "Events Project Manager",
+        "contract": "Permanent",
+        "location": "Paris",
+        "type": "Executive",
+        "desc": "You will design and orchestrate exceptional events — weddings, private parties, corporate events — ensuring an impeccable experience for our clients.",
+        "missions_title": "RESPONSIBILITIES",
+        "profile_title": "REQUIREMENTS",
+        "missions": [
+          "Client brief and event project design",
+          "Supplier selection and coordination",
+          "Budget and timeline management",
+          "Day-of coordination and contingency management",
+          "Post-event debrief and satisfaction follow-up"
+        ],
+        "profile": [
+          "Minimum 3 years experience in premium or luxury events",
+          "Ability to manage multiple projects simultaneously",
+          "Creativity, rigour and keen eye for detail",
+          "Supplier network in the events sector",
+          "Fluent English"
+        ],
+        "apply": "APPLY →"
+      },
+      {
+        "title": "Hotel Housekeeping Agent",
+        "contract": "Permanent",
+        "location": "Paris & surroundings",
+        "type": "Full time",
+        "desc": "You will work in partner hotel establishments to maintain rooms and common areas to international hotel standards.",
+        "missions_title": "RESPONSIBILITIES",
+        "profile_title": "REQUIREMENTS",
+        "missions": [
+          "Room cleaning and preparation to hotel protocol",
+          "Common area maintenance",
+          "Hotel linen setup",
+          "Quality control before room handover",
+          "Reporting technical anomalies"
+        ],
+        "profile": [
+          "Experience in hospitality or home services",
+          "Rigour, discretion and attention to detail",
+          "Driving licence preferred",
+          "Punctuality and professionalism"
+        ],
+        "apply": "APPLY →"
+      },
+      {
+        "title": "Spontaneous Application",
+        "contract": "All profiles",
+        "location": "",
+        "type": "All contracts",
+        "desc": "Your profile does not exactly match our current openings? Send us your spontaneous application. We are always looking for talent who share our passion for excellence.",
+        "missions_title": "WHAT WE LOOK FOR",
+        "profile_title": "",
+        "missions": [
+          "Strong service and client orientation",
+          "Exemplary discretion and professionalism",
+          "Adaptability and versatility",
+          "Passion for excellence and luxury"
+        ],
+        "profile": [],
+        "apply": "SEND MY APPLICATION →"
+      }
+    ]
+  }
+};
+
+function applyOffresLang(l) {
+  const o = OFFRES_T[l] || OFFRES_T.fr;
+  const g = id => document.getElementById(id);
+  if(g('offres-pre')) g('offres-pre').textContent = o.pre;
+  if(g('offres-title')) g('offres-title').textContent = o.title;
+  if(g('offres-subtitle')) g('offres-subtitle').textContent = o.subtitle;
+  if(g('offres-cta')) g('offres-cta').textContent = o.cta_bottom;
+  if(g('offres-quote')) g('offres-quote').textContent = o.quote_bottom;
+  o.jobs.forEach((job, i) => {
+    if(g('job-title-'+i)) g('job-title-'+i).textContent = job.title;
+    if(g('job-contract-'+i)) g('job-contract-'+i).textContent = job.contract;
+    if(g('job-location-'+i)) g('job-location-'+i).textContent = job.location;
+    if(g('job-type-'+i)) g('job-type-'+i).textContent = job.type;
+    if(g('job-desc-'+i)) g('job-desc-'+i).textContent = job.desc;
+    if(g('job-missions-title-'+i)) g('job-missions-title-'+i).textContent = job.missions_title;
+    if(g('job-profile-title-'+i)) g('job-profile-title-'+i).textContent = job.profile_title;
+    if(g('job-missions-'+i)) g('job-missions-'+i).innerHTML = job.missions.map(m=>'<li>'+m+'</li>').join('');
+    if(g('job-profile-'+i)) g('job-profile-'+i).innerHTML = job.profile.map(p=>'<li>'+p+'</li>').join('');
+    if(g('job-apply-'+i)) g('job-apply-'+i).textContent = job.apply;
+  });
+}
+
+document.addEventListener("DOMContentLoaded",()=>{
+  applyOffresLang(lang);
+  const origSL = window.setLang || function(){};
+  window.setLang = function(l){ origSL(l); applyOffresLang(l); };
+});
+function toggleJob(header){
+  const body=header.nextElementSibling;
+  const arrow=header.querySelector('.job-arrow');
+  const isOpen=body.classList.contains('open');
+  document.querySelectorAll('.job-body.open').forEach(b=>{
+    b.classList.remove('open');
+    b.previousElementSibling.querySelector('.job-arrow').classList.remove('open');
+  });
+  if(!isOpen){body.classList.add('open');arrow.classList.add('open');}
+}
 </script>
 </body>
 </html>
